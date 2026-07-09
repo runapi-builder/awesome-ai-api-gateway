@@ -20,6 +20,7 @@ An AI API gateway is a service that:
 | [OpenRouter](https://openrouter.ai) | 300+ LLMs | Credit card, crypto | ~5% markup + 5.5% deposit fee | US |
 | [AI/ML API](https://aimlapi.com) | 400+ (LLM + image + video + audio) | Credit card, crypto | Similar to OpenRouter | US |
 | [Portkey](https://portkey.ai) | 250+ models | Credit card | Free gateway, pay providers directly | US |
+| [RunAPI](https://runapi.ai) | LLM + image/video/audio model APIs | Public pricing | Varies by model/job | Cloud-hosted |
 | [LiteLLM](https://www.litellm.ai) | 100+ providers | Self-hosted (open source) | Free (self-host) | Self-hosted |
 | [Bifrost](https://github.com/aitsuki/bifrost) | 23+ providers | Self-hosted (open source) | Free (open source) | Self-hosted |
 | [Helicone](https://helicone.ai) | Multiple providers | Credit card | Free gateway tier, observability focus | US |
